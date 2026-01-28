@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_hud_panel_bg.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\hud_panel_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.nitrogoal.app-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.nitrogoal.app-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_control_button_normal.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\control_button_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_ball.png.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\ball.png"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_control_button_pressed.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\control_button_pressed.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_enemy_small.png.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\enemy_small.png"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_control_button_bg.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\control_button_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-debug-23:\\drawable_player_small.png.flat",
+        "source": "C:\\Users\\Soets\\.gradle\\daemon\\8.13\\com.nitrogoal.app-main-25:\\drawable\\player_small.png"
+    }
+]
